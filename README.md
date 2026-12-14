@@ -50,3 +50,21 @@ Este repositório foi organizado para disponibilizar:
 - **Planilhas de triagem:** decisões de seleção e exclusão e suas justificativas.
 - **Matriz de extração:** classificação dos estudos, problemas e técnicas de identificação.
 - **Registro do uso de IA:** documentação do apoio de ferramentas de Inteligência Artificial durante a pesquisa.
+
+
+## Mapa de rastreabilidade das tabelas
+
+| Resultado do artigo | Arquivo de origem |
+|---|---|
+| Tabela 1 — Evolução da seleção | triagem_squad8.xlsx |
+| Tabela 2 — Categorias de problemas | matriz_extracao_Squad8.xlsx |
+| Tabela 3 — Técnicas de verificação | matriz_extracao_Squad8.xlsx |
+| Tabela 4 — Exemplos de estudos | matriz_extracao_Squad8.xlsx |
+
+Os identificadores ACM permitem relacionar
+os registros das planilhas aos estudos.
+
+O arquivo acm.bib reúne os registros
+bibliográficos e seus respectivos dados
+de identificação.
+
